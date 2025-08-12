@@ -1,0 +1,20 @@
+{
+  "name": "playwrighttests",
+  "version": "1.0.0",
+  "main": "example.spec.js",
+  "scripts": {
+    "test": "npx playwright test tests/WebAPIPart1.spec.js --headed"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@playwright/test": "^1.44.1",
+    "@types/node": "^20.14.0"
+  },
+  "dependencies": {
+    "@cucumber/cucumber": "^10.8.0",
+    "playwrighttests": "file:"
+  }
+}
